@@ -40,18 +40,18 @@ Get `TANUKI_TUMBLE_V100.zip` from [Releases](../../releases/latest).
 
 | Key | Action |
 |---|---|
-| 4 / 6 | Walk left / right |
-| 8 / 2 | Climb up / down a vine (2 while on a log kicks it) |
+| 4 / 6 (or ← / →) | Walk left / right |
+| 8 / 2 (or ↑ / ↓) | Climb up / down a vine (2 while on a log kicks it) |
 | SPACE | Jump (start on the title screen) |
 
 ## How to play
 
-- A log that hits you is a miss, but if you land on it, it carries you. Press 2 while riding to kick it away.
-- Hitting logs and enemies scores points; breaking several in a row builds a chain bonus.
-- Collect the 3 nuts on a screen to raise the flag at the goal, then touch it to move on.
-- Running out of time, enemies and pits cost a life (a warning sounds at 10 seconds left). An extra life at 20000 points.
-- In 5-3, ride a log on the roof and kick it at the big tanuki. Three hits win.
-- After the ending, YES starts a second round (score and lives carry over); NO returns to the title.
+- You have 3 lives. A log that hits you from the side is a miss, but if you jump and land on top of it, it carries you (10 points a second while riding).
+- While riding, turn with left / right and press 2 (down) to kick the log the way you face. A kicked log breaks other logs and enemies it hits for points; the more you break in a row, the more it is worth. SPACE jumps off the log.
+- Collect the 3 nuts on a screen (just walk or jump through them; 100 points each) to raise the flag over the goal. Reach the goal once the flag is up to clear the screen; the time left is turned into points.
+- Running out of time, enemies and pits cost a life (a warning sounds at 10 seconds left). One extra life, at 20000 points.
+- In 5-3, kick logs at the big tanuki. He gets angrier and faster with every hit, and three hits win.
+- After the ending, YES starts a second round (score and lives carry over); NO returns to the title. Choose with 4 / 6 and confirm with SPACE.
 
 ## Music
 
