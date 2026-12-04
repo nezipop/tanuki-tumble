@@ -1,0 +1,35 @@
+TANUKI TUMBLE (ころがり山)
+Copyright (C) 2026 NEZIPOP
+
+---------------------------------------------------------------
+配布について(日本語)
+---------------------------------------------------------------
+
+1. このソフト(MZT ファイル TANUKI_TUMBLE.mzt・TANUKI_TUMBLE_GM.mzt、
+   音楽の WAV、画面写真と説明書)はフリーウェアです。無料で遊べます。
+2. MZT ファイルと説明書を改変せずに、そのまま配るのであれば、
+   再配布は自由です。
+3. 営利目的での配布(販売、雑誌の付録など)は、作者にご相談ください。
+4. このソフトを使って生じたどのような損害にも、作者は責任を負いません。
+5. このソフトは Claude などの AI を使って制作しました。
+6. MZ-2000 / MZ-2200 はシャープ株式会社の商標です。
+
+連絡先: このリポジトリの Issues
+
+---------------------------------------------------------------
+Terms of distribution (English)
+---------------------------------------------------------------
+
+1. This software (the MZT files TANUKI_TUMBLE.mzt and TANUKI_TUMBLE_GM.mzt,
+   the WAV music files, the screenshots and the manuals) is freeware.
+   It is free to play.
+2. You may redistribute it freely, as long as the MZT files and the
+   manuals are passed on unchanged.
+3. For commercial distribution (sale, magazine cover disks, etc.),
+   please contact the author first.
+4. The author accepts no responsibility for any damage arising from the
+   use of this software.
+5. This software was made with the help of AI, including Claude.
+6. MZ-2000 and MZ-2200 are trademarks of Sharp Corporation.
+
+Contact: this repository's Issues
