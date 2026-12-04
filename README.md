@@ -1,6 +1,6 @@
 # ころがり山(TANUKI TUMBLE)
 
-**シャープ MZ-2000 用 アクションゲーム**  ·  Ver 1.00  ·  (C) 2026 NEZIPOP powered by Claude
+**シャープ MZ-2000 用 アクションゲーム**  ·  Ver 1.01  ·  (C) 2026 NEZIPOP powered by Claude
 
 [English](README_EN.md)
 
@@ -19,10 +19,12 @@
 | ![1-1](images/stage1-1.png) | ![5-2](images/stage5-2.png) |
 | **旗が立ったところ** | **エンディング** |
 | ![旗](images/flag.png) | ![エンディング](images/ending.png) |
+| **グリーンモニタ版 1-1** | **グリーンモニタ版 2-2** |
+| ![GM 1-1](images/mono-stage1-1.png) | ![GM 2-2](images/mono-stage4.png) |
 
 ## ダウンロード
 
-[Releases](../../releases/latest) から `TANUKI_TUMBLE_V100.zip` をダウンロードしてください。
+[Releases](../../releases/latest) から `TANUKI_TUMBLE_V101.zip` をダウンロードしてください。
 
 | ファイル | 中身 |
 |---|---|
@@ -68,6 +70,7 @@
 
 ## 更新履歴
 
+- **Ver 1.01**(2026-12-04): グリーンモニタ版の絵を作り直しました(色の境目が真っ黒に潰れていた丸太やうり坊などを、見やすいベタ塗りと縁取りに)。カラー版は 1.00 と同じです。
 - **Ver 1.00**(2026-12-XX): 最初の公開。
 
 ## 配布について

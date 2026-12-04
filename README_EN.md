@@ -1,6 +1,6 @@
 # TANUKI TUMBLE
 
-**An action game for the Sharp MZ-2000**  ·  Ver 1.00  ·  (C) 2026 NEZIPOP powered by Claude
+**An action game for the Sharp MZ-2000**  ·  Ver 1.01  ·  (C) 2026 NEZIPOP powered by Claude
 
 [日本語](README.md)
 
@@ -19,10 +19,12 @@ Ride the rolling logs, kick them at your enemies and climb the vines to reach th
 | ![1-1](images/stage1-1.png) | ![5-2](images/stage5-2.png) |
 | **The flag is up** | **Ending** |
 | ![Flag](images/flag.png) | ![Ending](images/ending.png) |
+| **Green monitor, 1-1** | **Green monitor, 2-2** |
+| ![GM 1-1](images/mono-stage1-1.png) | ![GM 2-2](images/mono-stage4.png) |
 
 ## Download
 
-Get `TANUKI_TUMBLE_V100.zip` from [Releases](../../releases/latest).
+Get `TANUKI_TUMBLE_V101.zip` from [Releases](../../releases/latest).
 
 | File | Contents |
 |---|---|
@@ -59,6 +61,7 @@ The WAV files in `music/` are the in-game tunes played through a model of the MZ
 
 ## Version history
 
+- **Ver 1.01** (2026-12-04): Redrew the green-monitor version. Small shapes such as logs and boars, which used to turn solid dark, now use solid fills and outlines so they are easier to read. The colour version is identical to 1.00.
 - **Ver 1.00** (2026-12-XX): First release.
 
 ## Terms of distribution
